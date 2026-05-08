@@ -1,0 +1,6 @@
+{
+  "name": "Super Web Bros",
+  "description": "A classic 2D platformer adventure optimized for mobile and desktop, featuring responsive touch controls, physics-based gameplay, and vibrant pixel-art aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Real-time Physics Engine", "Mobile-first Responsive Gameplay", "Custom Sprite Rendering"]
+}
